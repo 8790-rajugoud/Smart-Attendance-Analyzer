@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- head section is the brain part of web page but not content shows on the screen.
+  It is like brain part of web page. It consists of: -->
+    <meta charset="UTF-8" />
+    <!--meta: means metadata(information about info) and 
+      charset means character set tells the browser to which characters to display and utf-8 is the encoding standard-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Attendance Analyzer</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Smart Attendance Analyzer</h1>
+            <p>Track attendance, monitor eligibility, and stay exam-ready.</p>
+        </header>
+        <section class="stats-grid">
+            <div class="card stats-card">
+                <h3>Total Subjects</h3>
+                <span class="span1" id="totalSubjects">6</span>
+            </div>
+            <div class="card stats-card">
+                <h3>Average Attendance</h3>
+                <span class="span1"  id="averageAttendance">76%</span>
+            </div>
+            <div class="card stats-card">
+                <h3>Eligible Subjects</h3>
+                <span class="span1" id="eligibleSubjects">4</span>
+            </div>
+            <div class="card stats-card">
+                <h3>Critical Subjects</h3>
+                <span class="span1" id="criticalSubjects">2</span>
+            </div>
+        </section>
+        <!-- form section -->
+        <section class="card2 form-section">
+            <h2>Add Subject</h2>
+            <form id="attendanceForm">
+                <div class="form-group">
+                    <label>Subject Name</label>
+                    <input type="text" placeholder="Enter Subject Name" id="subjectName" />
+                </div>
+                <div class="form-group">
+                    <label>Total Classes</label>
+                    <input type="number" placeholder="Enter Subject Name" id="total" />
+                </div>
+                <div class="form-group">
+                    <label>Attended Classes</label>
+                    <input type="number" placeholder="Enter Subject Name" id="attendedClasses" />
+                </div>
+                <button type="submit" id="addBtn">Add Subject</button>
+            </form>
+        </section>
+        <!-- TABLE SECTION -->
+        <section class="card2 table-section">
+
+            <h2>Attendance Records</h2>
+            <div class="table-wrapper">
+                <table border="0">
+                    <!--table tag is used to create table in html docs add content in rows and columns-->
+                    <thead>
+                        <!--table head used to define columns-->
+                        <tr>
+                            <th>Subject</th>
+                            <th>Totals Days</th>
+                            <th>Attended</th>
+                            <th>Attendance %</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="attendanceTableBody">
+                       
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
